@@ -50,3 +50,7 @@ desktop.ini
 *.njsproj
 *.sln
 *.sw?
+
+# CI logs & failure reports
+.ci-logs/
+.ci-report/

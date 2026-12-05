@@ -95,9 +95,9 @@ npm run electron:dev
 
 ## Documentation Suite (`docs/`)
 
-- **[`docs/PRODUCT.md`](docs/PRODUCT.md)** — Product vision, user experience requirements, and active feature anchors.
-- **[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)** — Subsystem mechanics, Mermaid dataflow diagrams, and verification commands.
-- **[`docs/DECISIONS_AND_TRAPS.md`](docs/DECISIONS_AND_TRAPS.md)** — Architectural pivot history and critical engineering traps.
-- **[`docs/VISUAL_LOG.md`](docs/VISUAL_LOG.md)** — Color-coded Obsidian & GitHub Mermaid flowcharts with plain-English feature walkthroughs.
+- **[`docs/PRODUCT.md`](docs/PRODUCT.md)** — Product vision, user experience intent, active features with live verification anchors, and the deferred wishlist.
+- **[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)** — High-level system map, tech-stack rationale, subsystem/flow Mermaid diagrams, canonical code anchors, and safe extension recipes.
+- **[`docs/DECISIONS_AND_TRAPS.md`](docs/DECISIONS_AND_TRAPS.md)** — Architectural pivots with rejected alternatives and the protected engineering landmines.
+- **[`AGENTS.md`](AGENTS.md)** — Repository-specific tech stack, CI-mirrored verification commands, directory conventions, and 1-line trap pointers.
 - **[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)** — Attribution and license notices for upstream engines and dependencies.
 - **[`LICENSE`](LICENSE)** — PolyForm Noncommercial License 1.0.0.
